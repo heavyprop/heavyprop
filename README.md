@@ -1,6 +1,8 @@
 # Test Out
-Sagitta in the Browser [WebAssembly](https://github.com/heavyprop/sagitta)
---
+
+Sagitta in the Browser (WebAssembly)
+**[▶ Try it now](https://heavyprop.github.io/sagitta_web/)**
+
 - **Interpreter**
 [sagitta](https://github.com/heavyprop/sagitta) the simple interpreted language
 
