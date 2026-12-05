@@ -1,5 +1,5 @@
 # Test Out
-Sagitta in the Browser (WebAssembly)[https://github.com/heavyprop/sagitta](https://heavyprop.github.io/sagitta_web/)
+Sagitta in the Browser [WebAssembly](https://github.com/heavyprop/sagitta]
 --
 - **Interpreter**
 [sagitta](https://github.com/heavyprop/sagitta) the simple interpreted language
